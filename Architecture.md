@@ -9,7 +9,7 @@ App.tsx                 # Root with scroll progress bar, skip navigation
 ├── Navbar.tsx          # Fixed nav with scroll detection, dark mode toggle
 ├── Hero.tsx            # Apple-style parallax landing with gradient orbs
 ├── About.tsx           # Skills with animated counters, parallax effects
-├── Projects.tsx        # Multi-view (Grid/Carousel/Table) with search/filter
+├── Projects.tsx        # Multi-view (Grid/Carousel/Table) with search/filter, carousel uses continuous sliding container
 ├── Donation.tsx        # Support section (Stripe, BTC, ETH)
 ├── Contact.tsx         # EmailJS contact form with dark mode
 ├── Footer.tsx          # Site footer
@@ -78,8 +78,9 @@ Framer Motion is used for:
 1. **Parallax scrolling** — Apple-style scroll-linked transforms using `useScroll`/`useTransform`
 2. **Page load** — Hero text staggers in with 0.1s delays
 3. **Scroll reveal** — Sections fade up with `whileInView`
-4. **Project modals** — AnimatePresence for thumbnail + modal transitions
-5. **Animated counters** — requestAnimationFrame-based counting
+4. **Project carousel** — Continuous sliding container with spring physics for smooth, infinite transitions
+5. **Project modals** — AnimatePresence for thumbnail + modal transitions (Grid/Table views)
+6. **Animated counters** — requestAnimationFrame-based counting
 
 Key features:
 - `prefers-reduced-motion` support for accessibility
