@@ -1,12 +1,12 @@
 # Deployment Platforms
 
-Guide to the 10 cloud platforms used across the 22 portfolio projects.
+Guide to the 11 cloud platforms used across the 25 portfolio projects.
 
 ## Platform Overview
 
 | Platform | Type | Projects | Free Tier |
 |----------|------|----------|-----------|
-| Vercel | Serverless | 11 projects | Hobby plan (free) |
+| Vercel | Serverless | 13 projects | Hobby plan (free) |
 | AWS Amplify | Full-stack | 1 project | 12 months free tier |
 | Azure Static Web Apps | Static + Functions | 1 project | Free tier available |
 | Heroku | PaaS | 1 project | Eco dynos ($5/mo) |
@@ -16,12 +16,13 @@ Guide to the 10 cloud platforms used across the 22 portfolio projects.
 | Surge.sh | Static hosting | 1 project | Free |
 | Firebase Hosting | Static + BaaS | 1 project | Spark plan (free) |
 | GitLab Pages | Static hosting | 1 project | Free with GitLab |
+| Cloudflare Workers | Edge Computing | 1 project | Free tier (100k req/day) |
 
-## Vercel (11 Projects)
+## Vercel (13 Projects)
 
 **Best for:** Next.js applications, static sites, serverless functions
 
-Used by: Coding Drills, PIIxelate, MLI Quiz, Historigal, AI Learning Hub, System Design, UI Patterns, Rules of ML, Sign Language, Grocery List, Snake Game
+Used by: Coding Drills, PIIxelate, MLI Quiz, Historigal, AI Learning Hub, System Design, UI Patterns, Rules of ML, Sign Language, Grocery List, Snake Game, Coding Tricks Practice, React 30
 
 **Deploy:**
 ```bash
@@ -146,3 +147,23 @@ Used by: Premium Auto Sales
 - GitLab CI/CD pipeline
 - Custom domains
 - Free with GitLab account
+
+## Cloudflare Workers (1 Project)
+
+**Best for:** Edge computing, serverless TypeScript, global low-latency apps
+
+Used by: Backend Engineer Detective
+
+**Key features:**
+- Deploy to 300+ data centers globally
+- V8 isolates (faster than containers)
+- 100,000 requests/day free tier
+- Sub-millisecond cold starts
+- Built-in KV storage
+
+**Deploy:**
+```bash
+npm install -g wrangler
+wrangler login
+wrangler deploy
+```

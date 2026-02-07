@@ -1,6 +1,6 @@
 # Projects Catalog
 
-Complete catalog of all 22 projects in the portfolio, organized by category.
+Complete catalog of all 25 projects in the portfolio, organized by category.
 
 ---
 
@@ -200,7 +200,37 @@ Modern grocery list app with dark theme.
 
 ---
 
-## Developer Tools & Games (4 projects)
+## Developer Tools & Games (7 projects)
+
+### Backend Engineer Detective
+Detective-style backend engineering challenges with mystery-solving gameplay.
+
+| Detail | Value |
+|--------|-------|
+| Stack | Cloudflare Workers, TypeScript |
+| Features | Detective-style challenges, backend mystery scenarios, interactive problem-solving |
+| Live | [TBD] |
+| Code | [TBD] |
+
+### Coding Tricks Practice
+Coding tricks and patterns practice with interactive examples.
+
+| Detail | Value |
+|--------|-------|
+| Stack | Next.js, Vercel, TypeScript |
+| Features | Coding patterns, interactive exercises, live code examples |
+| Live | [TBD] |
+| Code | [TBD] |
+
+### React 30
+30 React challenges and exercises for learning and practice.
+
+| Detail | Value |
+|--------|-------|
+| Stack | React, Vercel, TypeScript |
+| Features | 30 progressive challenges, React fundamentals, component practice |
+| Live | [TBD] |
+| Code | [TBD] |
 
 ### UI Patterns React
 90+ production-ready React UI components with WCAG 2.1 AA compliance.

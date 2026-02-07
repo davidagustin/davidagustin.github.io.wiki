@@ -43,7 +43,7 @@ The site will open at [http://localhost:3000](http://localhost:3000).
 
 ```typescript
 {
-  id: 23,  // Increment from last ID
+  id: 26,  // Increment from last ID (currently 25 projects)
   title: 'Project Name',
   description: 'Brief description of the project.',
   technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
@@ -59,7 +59,8 @@ The site will open at [http://localhost:3000](http://localhost:3000).
 }
 ```
 
-3. The project will automatically appear in the Projects grid with filtering support.
+3. Optionally add a screenshot to `public/screenshots/project-{id}.png`
+4. The project will automatically appear in all three views (Grid/Carousel/Table) with filtering support.
 
 ## Modifying Sections
 
@@ -67,13 +68,14 @@ Each section is an independent component in `src/components/`:
 
 | File | Section |
 |------|---------|
-| `Hero.tsx` | Landing/intro area |
-| `About.tsx` | Skills and background |
-| `Projects.tsx` | Project grid with filters |
+| `Hero.tsx` | Apple-style parallax landing |
+| `About.tsx` | Skills with animated counters |
+| `Projects.tsx` | Multi-view (Grid/Carousel/Table) with search/filter |
 | `Donation.tsx` | Support/donation options |
-| `Contact.tsx` | Email contact form |
+| `Contact.tsx` | Email contact form with dark mode |
 | `Footer.tsx` | Footer with links |
-| `Navbar.tsx` | Fixed navigation |
+| `Navbar.tsx` | Fixed navigation with dark mode toggle |
+| `Snackbar.tsx` | Toast notifications |
 
 ## Customizing Colors
 

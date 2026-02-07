@@ -5,19 +5,22 @@ Technical architecture and design decisions for the portfolio site.
 ## Component Structure
 
 ```
-App.tsx
-├── Navbar.tsx          # Fixed nav, scroll detection, mobile hamburger
-├── Hero.tsx            # Dark-themed landing, social links
-├── About.tsx           # 4 skill groups, stats counters
-├── Projects.tsx        # Search, category filter, 22 project cards
-├── Donation.tsx        # Stripe, BTC, ETH with clipboard copy
-├── Contact.tsx         # EmailJS form with Snackbar notifications
-└── Footer.tsx          # Links, social icons, copyright
+App.tsx                 # Root with scroll progress bar, skip navigation
+├── Navbar.tsx          # Fixed nav with scroll detection, dark mode toggle
+├── Hero.tsx            # Apple-style parallax landing with gradient orbs
+├── About.tsx           # Skills with animated counters, parallax effects
+├── Projects.tsx        # Multi-view (Grid/Carousel/Table) with search/filter
+├── Donation.tsx        # Support section (Stripe, BTC, ETH)
+├── Contact.tsx         # EmailJS contact form with dark mode
+├── Footer.tsx          # Site footer
+└── Snackbar.tsx        # Toast notifications (role="alert")
 ```
 
 ## Data Flow
 
 All project data lives in `src/utils/constants.ts` as typed arrays. Components import and render this data. There is no backend, API calls, or database — the site is entirely static except for the EmailJS contact form.
+
+Dark mode state is managed via `useTheme` hook with localStorage persistence. Scroll animations use Framer Motion's `useScroll` and `useTransform` hooks for parallax effects.
 
 ```
 constants.ts
@@ -33,18 +36,21 @@ All data structures are typed in `src/types/index.ts`:
 
 | Interface | Properties |
 |-----------|-----------|
-| `Project` | id, title, description, technologies[], githubUrl, liveUrl?, category, features[] |
+| `Project` | id, title, description, technologies[], githubUrl, liveUrl?, category, features[], screenshot? |
 | `SocialLink` | icon, url, label |
 | `ContactInfo` | icon, label, value, url, color |
+
+Note: Projects no longer have an `icon` field (removed in v2 redesign). Screenshots are stored in `public/screenshots/project-{id}.png`.
 
 ## Styling Architecture
 
 ### Tailwind CSS Configuration
 
-The `tailwind.config.js` defines two custom color scales:
+The `tailwind.config.js` defines two custom color scales with dark mode support:
 
 - **`primary`** — Blue tones (50-900) for accent elements
 - **`surface`** — Slate tones (50-950) for backgrounds, text, borders
+- **`darkMode`** — Class-based strategy (`darkMode: 'class'`) for theme toggle
 
 ### CSS Layers
 
@@ -69,11 +75,16 @@ The `index.css` uses three Tailwind layers:
 
 Framer Motion is used for:
 
-1. **Page load** — Hero text staggers in with 0.1s delays
-2. **Scroll reveal** — Sections fade up with `whileInView`
-3. **Loading screen** — Simple opacity fade
+1. **Parallax scrolling** — Apple-style scroll-linked transforms using `useScroll`/`useTransform`
+2. **Page load** — Hero text staggers in with 0.1s delays
+3. **Scroll reveal** — Sections fade up with `whileInView`
+4. **Project modals** — AnimatePresence for thumbnail + modal transitions
+5. **Animated counters** — requestAnimationFrame-based counting
 
-No floating/bouncing animations or decorative motion. Animations serve to establish visual hierarchy on scroll.
+Key features:
+- `prefers-reduced-motion` support for accessibility
+- WCAG 2.1 AA compliance patterns
+- Skip-to-content link for keyboard navigation
 
 ## Email Integration
 

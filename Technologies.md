@@ -1,6 +1,6 @@
 # Technology Reference
 
-Complete catalog of technologies used across all 22 projects.
+Complete catalog of technologies used across all 25 projects.
 
 ## Frontend Frameworks
 
@@ -19,7 +19,7 @@ Complete catalog of technologies used across all 22 projects.
 
 | Technology | Projects |
 |------------|----------|
-| TypeScript | 18 of 22 projects |
+| TypeScript | 21 of 25 projects |
 | JavaScript | All projects |
 | Python | ML Dashboard (Scikit-learn, XGBoost, LightGBM) |
 | HTML5/CSS3 | All projects |
@@ -28,7 +28,7 @@ Complete catalog of technologies used across all 22 projects.
 
 | Technology | Projects |
 |------------|----------|
-| Tailwind CSS | 17+ projects |
+| Tailwind CSS | 20+ projects (with dark mode in portfolio) |
 | Material-UI | ML Dashboard |
 | Material Design | FoodRater |
 | BEM CSS | React Interview Sandbox |
@@ -71,7 +71,7 @@ Complete catalog of technologies used across all 22 projects.
 
 | Platform | Projects Deployed |
 |----------|------------------|
-| Vercel | Coding Drills, PIIxelate, MLI Quiz, Historigal, AI Learning Hub, System Design, UI Patterns, Rules of ML, Sign Language, Grocery List, Snake Game |
+| Vercel | Coding Drills, PIIxelate, MLI Quiz, Historigal, AI Learning Hub, System Design, UI Patterns, Rules of ML, Sign Language, Grocery List, Snake Game, Coding Tricks, React 30 |
 | AWS Amplify | StreamFlix |
 | Azure Static Web Apps | TechStore |
 | Heroku | Sudoku Game |
@@ -81,6 +81,7 @@ Complete catalog of technologies used across all 22 projects.
 | Surge.sh | Luxury Realty |
 | Firebase Hosting | FoodRater |
 | GitLab Pages | Premium Auto Sales |
+| Cloudflare Workers | Backend Engineer Detective |
 
 ## Build Tools
 
@@ -104,8 +105,10 @@ Complete catalog of technologies used across all 22 projects.
 
 | Tool | Used In |
 |------|---------|
-| Framer Motion | Portfolio, Snake Game |
+| Framer Motion | Portfolio (parallax scroll), Snake Game |
 | CSS Transitions | All projects |
+| AnimatePresence | Portfolio (project modals) |
+| requestAnimationFrame | Portfolio (animated counters) |
 
 ## Other
 
