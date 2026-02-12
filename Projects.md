@@ -1,6 +1,6 @@
 # Projects Catalog
 
-Complete catalog of all 26 projects in the portfolio, organized by category.
+Complete catalog of all 27 projects in the portfolio, organized by category.
 
 ---
 
@@ -211,7 +211,7 @@ Modern grocery list app with dark theme.
 
 ---
 
-## Developer Tools & Games (7 projects)
+## Developer Tools & Games (8 projects)
 
 ### Backend Engineer Detective
 Detective-style backend engineering challenges with mystery-solving gameplay.
@@ -281,3 +281,13 @@ Modern Snake game with 60fps gameplay and responsive controls.
 | Features | 60fps gameplay, responsive controls, high score tracking |
 | Live | [Vercel](https://classic-snake-game-phi.vercel.app/) |
 | Code | [github.com/davidagustin/classic-snake-game](https://github.com/davidagustin/classic-snake-game) |
+
+### Game Room
+Real-time multiplayer game platform with Tic-Tac-Toe and Chess. Turborepo monorepo with Expo mobile client, Fastify server, and shared game logic package. Features Socket.IO rooms, dual-storage (Redis + PostgreSQL), JWT auth with refresh token rotation, AI opponents (minimax + alpha-beta), ELO ratings, and full CI/CD to AWS EC2 via Docker and Terraform.
+
+| Detail | Value |
+|--------|-------|
+| Stack | Expo 52, React Native, Fastify 5, Socket.IO 4.8, PostgreSQL 16, Redis 7, Prisma, Zustand, Docker, Terraform, Nginx, GitHub Actions |
+| Features | Real-time multiplayer, Socket.IO rooms, AI opponents, ELO ratings, JWT auth with refresh token rotation, CI/CD to AWS EC2 |
+| Live | [game-practice-aws.com](https://game-practice-aws.com/) |
+| Code | [github.com/davidagustin/tic-tac-toe](https://github.com/davidagustin/tic-tac-toe) |

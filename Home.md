@@ -1,10 +1,10 @@
 # David Agustin — Portfolio Wiki
 
-Welcome to the wiki for [davidagustin.github.io](https://davidagustin.github.io), a personal portfolio showcasing 26 full-stack projects across web development, AI/ML, and cloud deployment.
+Welcome to the wiki for [davidagustin.github.io](https://davidagustin.github.io), a personal portfolio showcasing 27 full-stack projects across web development, AI/ML, and cloud deployment.
 
 ## Quick Links
 
-- [Projects Catalog](Projects) — Complete list of all 26 projects with details
+- [Projects Catalog](Projects) — Complete list of all 27 projects with details
 - [Architecture](Architecture) — Technical architecture and design decisions
 - [Technology Reference](Technologies) — All technologies used across projects
 - [Setup Guide](Setup) — Local development and deployment instructions
@@ -28,7 +28,7 @@ The portfolio is a single-page React application with these sections:
 |---------|---------|
 | Hero | Apple-style parallax landing with gradient orbs |
 | About | Skills with animated counters and parallax effects |
-| Projects | Multi-view (Grid/Carousel/Table) with search, filtering, and 26 projects |
+| Projects | Multi-view (Grid/Carousel/Table) with search, filtering, and 27 projects |
 | Donation | Support section with Stripe, BTC, and ETH options |
 | Contact | EmailJS-powered contact form with dark mode |
 
