@@ -1,10 +1,10 @@
 # Projects Catalog
 
-Complete catalog of all 25 projects in the portfolio, organized by category.
+Complete catalog of all 26 projects in the portfolio, organized by category.
 
 ---
 
-## Education & Learning (6 projects)
+## Education & Learning (7 projects)
 
 ### Coding Drills
 Interactive learning platform for mastering coding through hands-on practice. Thousands of problems across 25 languages and 4 frontend frameworks.
@@ -65,6 +65,17 @@ ASL learning app with real-time AI-powered hand tracking using MediaPipe.
 | Features | Real-time hand tracking, AI gesture recognition, personalized learning |
 | Live | [spell-your-name.vercel.app](https://spell-your-name.vercel.app/) |
 | Code | [github.com/davidagustin/spell-your-name](https://github.com/davidagustin/spell-your-name) |
+
+
+### TypeCode
+Precision typing practice for programmers with 12 built-in code lessons, real-time WPM and accuracy tracking, custom code upload, and language-aware auto-completion. Deployed on Cloudflare Workers edge network.
+
+| Detail | Value |
+|--------|-------|
+| Stack | React 19, TypeScript 5.9, React Router 7, Tailwind CSS 4, Vite 6, Cloudflare Workers |
+| Features | 12 code lessons, real-time WPM/accuracy tracking, custom code upload, language-aware auto-completion |
+| Live | [typing-app.app-production.workers.dev](https://typing-app.app-production.workers.dev/) |
+| Code | [github.com/davidagustin/typing-app](https://github.com/davidagustin/typing-app) |
 
 ---
 
