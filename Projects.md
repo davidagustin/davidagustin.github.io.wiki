@@ -1,6 +1,6 @@
 # Projects Catalog
 
-Complete catalog of all 27 projects in the portfolio, organized by category.
+Complete catalog of all 28 projects in the portfolio, organized by category.
 
 ---
 
@@ -100,6 +100,19 @@ Machine learning analysis dashboard with 10+ algorithms and interactive visualiz
 | Features | 10+ ML algorithms, interactive visualizations, hyperparameter tuning |
 | Live | [machine-learning-project-theta.vercel.app](https://machine-learning-project-theta.vercel.app) |
 | Code | [github.com/davidagustin/machine-learning-project](https://github.com/davidagustin/machine-learning-project) |
+
+---
+
+## Research (1 project)
+
+### Pickleball Research
+The most comprehensive pickleball research platform on the web. 31 interactive pages covering 587 paddles, 160+ pro athletes, 130+ drills, 16 illustrated plays, live PPA tournament data, a tactical whiteboard, paddle physics simulator, paddle builder with 3D rendering, strategy decision trees, and a 46,000-line digital magazine. All data visualizations are hand-coded SVG with zero charting libraries.
+
+| Detail | Value |
+|--------|-------|
+| Stack | Next.js 16, React 19, TypeScript 5, Tailwind CSS 4, Puppeteer, Cloudflare Workers |
+| Features | 587 paddle database, 160+ pro athletes, 130+ drills, live tournament data, tactical whiteboard, paddle physics lab |
+| Live | [pickleball-research.vercel.app](https://pickleball-research.vercel.app) |
 
 ---
 
