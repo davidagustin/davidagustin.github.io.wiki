@@ -113,7 +113,6 @@ The most comprehensive pickleball research platform — 51 pages, 1,014 paddles 
 | Stack | Next.js 16, React 19, TypeScript, Tailwind CSS v4, Supabase, Pinecone, Typesense, tRPC, Upstash Redis, BetterAuth, PostHog, Sentry, Axiom, Trigger.dev, Cloudinary, Vitest, Playwright, Storybook, Biome |
 | Features | 1,014 paddle database (92 brands), 266 pro athletes, 130+ drills, 46,458-line magazine, 798 automated tests, 15+ cloud services |
 | Live | [pickleball-research.com](https://pickleball-research.com) |
-| Code | [github.com/davidagustin/pickleball-research](https://github.com/davidagustin/pickleball-research) |
 
 ---
 
